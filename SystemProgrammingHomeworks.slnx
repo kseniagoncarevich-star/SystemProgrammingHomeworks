@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ForHomework2/ForHomework2.vcxproj" Id="90f542f1-1d4a-465b-86c7-3198761790dd" />
+  <Project Path="Homework1/Homework1.csproj" Id="14a81e50-ccdf-49c5-bde1-e21600bc0fad" />
+  <Project Path="Homework2/Homework2.csproj" Id="806280b1-66ab-4ce0-ba95-ebb47c392800" />
+  <Project Path="Homework3_1/Homework3_1.csproj" Id="77d87914-1b45-4a55-badd-80d19dce785c" />
+  <Project Path="Homework3_2/Homework3_2.csproj" Id="f4591ee4-6549-490a-91bf-8235c5e4e114" />
+  <Project Path="Homework4/Homework4.csproj" Id="6b9ebbbe-4091-4ff6-a37f-4397210b3112" />
+  <Project Path="Homework5/Homework5.csproj" Id="6c6a5176-b56e-4f39-b814-91deb695f035" />
+</Solution>
